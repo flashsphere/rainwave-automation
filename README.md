@@ -17,6 +17,10 @@ Enable/Disable the options that will run when the song changes. You need to be l
 ### Cookies
 Import/export your rainwave.cc cookies to use the same session on another device/machine. Useful when you need to sign in to Rainwave on a device where Discord access is unavailable or blocked.
 
+## Download
+- Chrome: https://chromewebstore.google.com/detail/rainwave-automation/ibldnkppbkajmdhdilpdnmjbolefdklb
+- Firefox: https://addons.mozilla.org/en-US/firefox/addon/rainwave-automation/
+
 ## Building from source
 
 Requirements:
