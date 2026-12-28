@@ -1,5 +1,3 @@
 minimumReleaseAgeExcludePrune: true
-allowBuilds:
-  esbuild: true
-  sharp: true
-  spawn-sync: true
+overrides:
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
